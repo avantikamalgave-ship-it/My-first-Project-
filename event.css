@@ -1,0 +1,64 @@
+body{
+    background-color:rgb(243, 92, 92);
+}
+section h2{
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+    color:bisque;
+}
+section h3{
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(68, 14, 156);
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+section h4{
+    font-family: 'Trebuchet MS','Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:rgb(94, 58, 211);
+    text-align: center;
+    letter-spacing: 20px;
+    font-size: 16px;
+}
+.carousel-container{
+    position:relative;
+    max-width: 500px;
+    margin:0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.carousel-image{
+    width: 100%;
+    height: 500px;
+    display:none;
+}
+.carousel-image.active{
+    display:block;
+}
+.carousel-btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgb(153, 71, 229);
+    color:bisque;
+    border:none;
+    padding:10px;
+    cursor: pointer;
+    font-size:40px;
+
+}
+.carousel-btn.prev{
+    left: 10px;
+}
+.carousel-btn.next{
+    right: 10px;
+}
+
+
+
+
+
+
+
